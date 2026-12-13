@@ -10,8 +10,11 @@ data-preprocess: R script used for data de-identification, curation, and preproc
 
 # Processed Data
 alterraw: Preprocessed ego–alter network data used in the analysis.
+
 egoraw: Preprocessed ego-level data used in the analysis.
+
 aae: Alter–alter tie data for the early-life period.
+
 aal: Alter–alter tie data for the later-life period.
 
 # Analysis
