@@ -20,7 +20,5 @@ aal: Alter–alter tie data for the later-life period.
 # Analysis
 network and Bayesian models: R script for social network analysis, visualization and Bayesian statistical modeling.
 
-
-
 The processed datasets and analysis scripts are provided to facilitate the reproducibility of the study.
 
